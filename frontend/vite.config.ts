@@ -1,10 +1,9 @@
 import { fileURLToPath, URL } from 'node:url'
 import { defineConfig } from 'vite'
-import vue from '@vitejs/plugin-vue'
 
+// 纯原生 TS 实现：不再引入 Vue，入口 HTML 直接挂载 main.ts。
 // 各页面从本地数据服务读取记录，入口位于 src/api/local-service.ts。
 export default defineConfig({
-  plugins: [vue()],
   resolve: {
     alias: {
       '@': fileURLToPath(new URL('./src', import.meta.url)),

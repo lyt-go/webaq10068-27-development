@@ -253,3 +253,12 @@ h2 {
 }
 .status-legend { display: flex; flex-wrap: wrap; gap: 12px; margin: 0 0 10px; font-size: 12px; color: var(--muted); }
 .legend-item { background: #eef2f7; border-radius: 999px; padding: 2px 10px; }
+/* 失败确认接班办理面板 */
+.handoff-panel { margin-top: 18px; background: #fff; border: 1px solid var(--border); border-radius: 10px; padding: 14px 16px; }
+.handoff-head { display: flex; justify-content: space-between; align-items: center; gap: 10px; }
+.handoff-head h3 { margin: 0; font-size: 15px; }
+.handoff-table { margin-top: 10px; }
+.handoff-table .digest-cell { font-family: ui-monospace, SFMono-Regular, Menlo, monospace; font-size: 12px; color: var(--muted); }
+.handoff-link { margin-left: 8px; }
+.notice-text { color: #047857; }
+.view-root:empty { min-height: 60vh; }
